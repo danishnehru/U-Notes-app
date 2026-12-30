@@ -96,7 +96,7 @@ Open your browser and visit:
 
 
 
-## 👨‍💻 Author
+## 👨‍💻 Author : Danish Nehru
 
 Built as a hands-on project to strengthen my understanding of **FastAPI and backend development**.
 
